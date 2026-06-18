@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="main.png" alt="VOCode Logo" width="120" />
+  <img src="https://i.ibb.co/rnL8TG0/rounded-corners.png" )" alt="VOCode Logo" width="120" />
 </p>
 
 <h1 align="center">VOCode</h1>
