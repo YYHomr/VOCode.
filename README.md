@@ -215,5 +215,5 @@ ISC License. See [package.json](package.json) for details.
 ---
 
 <p align="center">
-  Built by <strong>Antigravity</strong> — Powered by <a href="https://github.com/anomalyco/opencode">VOAI</a>
+  Built by <strong>Antigravity</strong> — Powered by <a href="https://vo-ai.netlify.app/">VOAI</a>
 </p>
